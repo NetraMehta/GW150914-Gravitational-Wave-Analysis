@@ -1,0 +1,8 @@
+numpy
+scipy
+matplotlib
+pandas
+gwpy
+gwosc
+cycler
+lalsuite
